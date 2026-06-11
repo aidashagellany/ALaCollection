@@ -1,16 +1,91 @@
-# React + Vite
+# ALaCollection
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive web application built with React and Vite, designed and developed by **Aida Shagellany**.
 
-Currently, two official plugins are available:
+## 🌐 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+https://aidashagellany.github.io/ALaCollection/
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* Modern and responsive user interface
+* Fast performance powered by Vite
+* Clean and maintainable React architecture
+* Mobile-friendly design
+* Optimized user experience
+* Scalable project structure
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* React
+* Vite
+* JavaScript (ES6+)
+* HTML5
+* CSS3
+
+## 📦 Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/aidashagellany/ALaCollection.git
+```
+
+Navigate to the project folder:
+
+```bash
+cd ALaCollection
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## 🚀 Build for Production
+
+```bash
+npm run build
+```
+
+## 📁 Project Structure
+
+```text
+src/
+├── components/
+├── assets/
+├── pages/
+├── App.jsx
+└── main.jsx
+
+public/
+```
+
+## 🎯 Goals
+
+This project focuses on:
+
+* Modern frontend development practices
+* Performance optimization
+* Responsive design principles
+* Clean and reusable code architecture
+
+## 👩‍💻 Developer
+
+**Aida Shagellany**
+
+Frontend Developer | React Developer
+
+GitHub:
+https://github.com/aidashagellany
+
+## 📄 License
+
+This project is available for educational and portfolio purposes.
